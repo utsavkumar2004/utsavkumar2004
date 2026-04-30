@@ -1,14 +1,14 @@
 ![logo](https://github.com/utsavkumar2004/utsavkumar2004/blob/main/poster.png)
 <h1 align="center">Hi 👋, I'm Utsav kumar</h1>
-<h3 align="center">A passionate MERN Stack developer & UI/UX designer</h3>
+<h3 align="center">A passionate MERN Stack developer & Data Analyst</h3>
 
 <img align="right" alt="coding" width="450px" margin-bottom="20px" src="https://user-images.githubusercontent.com/74038190/219923823-bf1ce878-c6b8-4faa-be07-93e6b1006521.gif">
 
 
 
-- 🌱 I’m currently learning **Backend & language ...**
+- 🌱 I’m currently learning **Backend & Analystics tools ...**
 
-- 💬 Ask me about **js, gsap, scrolltrigger, locomotivjs**
+- 💬 Ask me about **js, Python, excel, PowerBi, gsap, scrolltrigger, locomotivjs**
 
 - 📫 How to reach me **utsavbhy@gmail.com**
 
