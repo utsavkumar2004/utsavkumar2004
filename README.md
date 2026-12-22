@@ -1,36 +1,48 @@
-![logo](https://github.com/utsavkumar2004/utsavkumar2004/blob/main/poster.png)
-<h1 align="center">Hi 👋, I'm Utsav kumar</h1>
-<h3 align="center">A passionate MERN Stack developer & Data Analyst</h3>
-
-<img align="right" alt="coding" width="450px" margin-bottom="20px" src="https://user-images.githubusercontent.com/74038190/219923823-bf1ce878-c6b8-4faa-be07-93e6b1006521.gif">
-
-
-
-- 🌱 I’m currently learning **Backend & Analystics tools ...**
-
-- 💬 Ask me about **js, Python, excel, PowerBi, gsap, scrolltrigger, locomotivjs**
-
-- 📫 How to reach me **utsavbhy@gmail.com**
-
-- ⚡ Fun fact **Why don't programmers like nature🏞️? Because it has too many bugs🦟🐛!**
-
-<h3 align="left">Connect with me:-</h3>
-<p align="left">
-<a href="https://linkedin.com/in/utsav-kumar-a07054219" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="utsav-kumar-a07054219" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/utsavkumar09" target="blank"><img align="center" src="https://avatars.githubusercontent.com/u/11960354?v=4" alt="utsavkumar09" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/utsavbhy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="utsavbhy" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/utsav_2004" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="utsav_2004" height="30" width="40" /></a>
-<a href="https://www.hackerearth.com/@utsavbhy" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/e/e8/HackerEarth_logo.png" alt="@utsavbhy" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/utsavsmb4" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="utsavsmb4" height="30" width="40" /></a>
+![Banner](https://github.com/utsavkumar2004/utsavkumar2004/blob/main/poster.png)
+ 
+<h1 align="center">Hi 👋, I'm Utsav Kumar</h1>
+<h3 align="center">Data Analyst | Aspiring Data Scientist & Data Engineer</h3>
+ 
+## About Me
+ 
+I am a Data Analyst at **Access Healthcare, Noida**. I work with data using Python, SQL, Excel and Power BI, and I have a background in web development that helps me build data-driven applications.
+ 
+- 🔭 Currently working as a **Data Analyst**
+- 🌱 Learning **data science, data engineering and backend development**
+- 💬 Ask me about **Power BI, Excel, Python and SQL**
+- 📫 Reach me at **utsavbhy@gmail.com**
+ 
+## Experience
+ 
+- **Data Analyst**, Access Healthcare, Noida (Present)
+- **Intern**, Sansys Informatics
+ 
+## Featured Project
+ 
+**Ride Booking Analytics Dashboard** (Power BI)
+An interactive dashboard analyzing ride bookings, revenue, cancellations and ratings across 7 vehicle types.
+ 
+## Tech Stack
+ 
+**Data:** ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811) ![Excel](https://img.shields.io/badge/Excel-217346)
+ 
+**Development:** ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+ 
+**Tools:** ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white)
+ 
+## Connect With Me
+ 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2)](https://linkedin.com/in/utsav-kumar-a07054219)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116)](https://www.leetcode.com/utsav_2004)
+[![HackerRank](https://img.shields.io/badge/HackerRank-00EA64)](https://www.hackerrank.com/utsavbhy)
+[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638)](https://www.codechef.com/users/utsavkumar09)
+[![HackerEarth](https://img.shields.io/badge/HackerEarth-2C3454)](https://www.hackerearth.com/@utsavbhy)
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-2F8D46)](https://auth.geeksforgeeks.org/user/utsavsmb4)
+ 
+## GitHub Stats
+ 
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=utsavkumar2004&show_icons=true" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs?username=utsavkumar2004&layout=compact" alt="Top languages" />
 </p>
-
-<h3 align="left">Languages,Frameworks & Tools:-</h3>
-<p align="left"> <a href="https://backbonejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/backbonejs/backbonejs-original-wordmark.svg" alt="backbonejs" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://e7.pngegg.com/pngimages/247/558/png-clipart-node-js-javascript-express-js-npm-react-github-angle-text.png" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.dribbble.com/users/808903/screenshots/3831862/dribbble_szablon__1_1.png" alt="" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://logos-world.net/wp-content/uploads/2020/11/Adobe-Photoshop-Logo.png" alt="photoshop" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a>
-<a href="https://excel.com/" target="_blank" rel="noreferrer"> <img src="https://download.logo.wine/logo/Microsoft_Excel/Microsoft_Excel-Logo.wine.png" alt="excel" width="40" height="40"/> </a> 
-<a href="https://powerbi.com/" target="_blank" rel="noreferrer"> <img src="https://logos-world.net/wp-content/uploads/2022/02/Power-BI-Logo.png" alt="powerbi" width="40" height="40"/> </a> </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=utsavkumar2004&show_icons=true&locale=en&layout=compact" alt="utsavkumar2004" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=utsavkumar2004&show_icons=true&locale=en" alt="utsavkumar2004" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=utsavkumar2004&" alt="utsavkumar2004" /></p>
+ 
